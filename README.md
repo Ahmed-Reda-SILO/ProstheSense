@@ -1,6 +1,6 @@
 ![ProstheSense • From Sensing to Sensation](media/banner.svg)
 
-**[▶ Watch the demo · 3 min 33 s](media/demo.mp4)**　 · 　[View the circuit](hardware/circuit.webp)　 · 　[Android debug APK](android/ProstheSenseV7p5.apk)　 · 　[Research roadmap](media/roadmap.webp)
+**[▶ Watch on YouTube](https://youtu.be/8EaPen8A1zE)**　 · 　[View the circuit](hardware/circuit.webp)　 · 　[Android debug APK](android/ProstheSenseV7p5.apk)　 · 　[Research roadmap](media/roadmap.webp)
 
 ## What changes inside a prosthetic socket?
 
@@ -15,7 +15,7 @@ The first prototype connects three areas of development — sensor electronics, 
 | ![Live gauges and sensor positions](media/63.png) | ![Circular view with four sensor markers](media/135.png) | ![Rotated transparent socket](media/171.png) |
 | 01:03 · Compare channels | 02:15 · Locate a change | 02:51 · Inspect another angle |
 
-[**Open the full demonstration**](media/demo.mp4) to follow Bluetooth Low Energy (BLE) setup, session configuration, unwrapped and hybrid views, trend charts and CSV recording.
+[**Open the full demonstration**](https://youtu.be/8EaPen8A1zE) to follow Bluetooth Low Energy (BLE) setup, session configuration, unwrapped and hybrid views, trend charts and CSV recording. [Download the MP4](media/demo.mp4?raw=true)
 
 > **Reading the colors** — Only the four marked positions have sensors. Colors between markers are interpolated. The gauges show relative analog-to-digital converter (ADC) readings. Pressure in kPa, socket fit and clinical outcomes cannot be inferred from these displays.
 
